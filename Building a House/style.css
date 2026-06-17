@@ -1,0 +1,303 @@
+:root {
+    --warning: #ff6918;
+    --warningDark: #f43702;
+    --secondaryDark: #292d33;
+    --secondary: #555c66;
+    --text-muted: #808080;
+    --titleFont: 'Oswald';
+}
+
+body {
+    font-family: 'Open Sans ';
+    background: #ffffff;
+    color: #111111;
+    overflow-x: hidden;
+}
+
+/* hero section */
+.hero-section {
+    min-height: 100vh;
+    width: 100%;
+    background: url(./images/2686700.jpg) no-repeat center center/cover;
+}
+
+.section-title h1 {
+    font-family: var(--titleFont);
+    letter-spacing: -3px;
+    font-size: 5.5rem;
+    font-weight: 800;
+    line-height: 0.85;
+    margin-bottom: 20px;
+}
+
+.text-warn {
+    color: var(--warning) !important;
+}
+
+.text-muted {
+    color: var(--secondary) !important;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.w {
+    max-width: 400px;
+}
+
+.form-control {
+    max-width: 300px;
+}
+
+@media (max-width: 768px) {
+    .form-control {
+        min-width: 100%;
+    }
+}
+
+.btn-danger {
+    background: linear-gradient(90deg, var(--warning) 0%, var(--warningDark) 100%);
+    letter-spacing: 1px;
+
+}
+
+.note-text {
+    font-style: italic;
+    font-size: 17px;
+    font-weight: 400;
+    color: #111111;
+}
+
+.note-text a {
+    color: #111111;
+}
+
+.services-section {
+    min-height: 90vh;
+}
+
+.bg-card-1 {
+    background-color: var(--warning);
+}
+
+.bg-card-2 {
+    background-color: var(--warningDark);
+}
+
+.bg-card-3 {
+    background-color: var(--secondaryDark);
+}
+
+.bg-card-4 {
+    background-color: var(--secondary);
+}
+
+.card-link-icon {
+    color: #ffffff;
+    font-size: 60px;
+}
+
+.card-number {
+    font-weight: 800 !important;
+    font-family: var(--titleFont);
+}
+
+.card-title {
+    font-size: 24px;
+    font-family: 'Oswald';
+}
+
+.card-text {
+    font-size: 16px;
+}
+
+.about-section {
+    background: #f2f2f2;
+    min-height: 70vh;
+}
+
+.section-description {
+    font-size: 20px;
+    color: var(--secondary);
+}
+
+.services-vision-section {
+    background-color: var(--warning);
+}
+
+.services-vision-section .row {
+    min-height: 80vh;
+}
+
+.vision-title {
+    font-family: var(--titleFont);
+    font-size: 3.5rem;
+}
+
+.vision-list li {
+    padding: 6px 0;
+    border-bottom: 1px solid #eee;
+    color: var(--secondary);
+    font-size: 0.95rem;
+}
+
+.img-cover {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+
+}
+
+.col-md-4 .flex-fill {
+    height: 50%;
+    overflow: hidden;
+}
+
+.create-section{
+    min-height: 60vh;
+}
+
+
+
+
+
+
+
+    .overlap-cards-wrapper {
+        position: relative;
+        margin-top: -150px; 
+        z-index: 5;          
+    }
+
+
+
+.feature-box-card {
+    border-radius: 0px !important; 
+        
+}
+.icon{
+    padding: 15px;
+    background: var(--warning);
+    border-radius: 50%;
+    color: #f2f2f2;
+    font-size: 40px;
+}
+
+.f-card-title{
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 3px;
+}
+
+
+
+.about-company-section {
+  background-color: #f5f7fa;
+}
+
+
+.about-line {
+  width: 90px;
+  height: 8px;
+  background-color: var(--warning);
+}
+
+.about-company-title {
+  font-family: var(--titleFont);
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: var(--warning);
+}
+
+.about-company-desc {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--secondary);
+  max-width: 520px;
+}
+
+.about-company-img {
+  width: 320px;
+  height: 320px;
+  object-fit: cover;
+}
+
+
+
+
+.contact-section {
+  background: url(./images/fvmin.jpg) no-repeat center center / cover;
+  position: relative;
+}
+
+.container-contact {
+    background-color: #ffffff;
+  position: relative;
+  z-index: 1;
+}
+.contact-title {
+  font-family: var(--titleFont);
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: var(--warning);
+}
+.contact-line {
+  width: 100px;
+  height: 4px;
+  background: var(--warning);
+}
+
+.contact-subtitle {
+  color: var(--secondaryDark);
+  font-weight: 400;
+  letter-spacing: 4px;
+  font-size: 20px;
+  margin: 24px auto 0;
+  
+}
+
+.contact-desc {
+  color: var(--text-muted);
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.contact-icon {
+  width: 45px;
+  height: 45px;
+  min-width: 45px;
+  background: var(--warning);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 1.1rem;
+}
+
+.contact-info-item p {
+  font-size: 0.95rem;
+  color: var(--secondary);
+  line-height: 1.7;
+  padding-top: 8px;
+}
+
+.contact-form .form-input-custom {
+  padding: 0.85rem 1rem;
+  border: 1px solid #cccccc;
+  background: #ffffff;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.95rem;
+  
+}
+
+.contact-form .form-input-custom::placeholder {
+  color: #aaaaaa;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact-title { font-size: 1.85rem; }
+}

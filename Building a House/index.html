@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Building a House</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body>
+    <!-- ====== NAVBAR ===== -->
+    <nav class="navbar bg-white" id="mainNav">
+      <div class="container-fluid py-3 px-4 px-lg-5 d-flex align-items-center">
+        <a href="#" class="navbar-brand">
+          <img src="./images/default-logo.png" alt="Logo" />
+        </a>
+        <button
+          type="button"
+          class="navbar-toggler ms-auto"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#off-canvas-navbar"
+          data-bs-controls="off-canvas-navbar"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="offcanvas offcanvas-start"
+          data-bs-theme="dark"
+          id="off-canvas-navbar"
+          tabindex="-1"
+        >
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title">Menu</h5>
+            <button
+              class="btn-close"
+              type="button"
+              data-bs-dismiss="offcanvas"
+            ></button>
+          </div>
+          <div class="offcanvas-body">
+            <div class="navbar-nav justify-content-end flex-grow pe-3">
+              <li class="nav-item">
+                <a href="#" class="text-bg-dark nav-link">Home</a>
+              </li>
+            </div>
+          </div>
+        </div>
+        <div class="icon-box d-flex align-items-center gap-3 ms-4">
+          <span>
+            <a href="#" class="nav-link"> <i class="bi bi-facebook"></i> </a
+          ></span>
+          <span>
+            <a href="#" class="nav-link"> <i class="bi bi-twitter"></i> </a
+          ></span>
+          <span>
+            <a href="#" class="nav-link"> <i class="bi bi-instagram"></i> </a
+          ></span>
+        </div>
+      </div>
+    </nav>
+    <!-- ====== END NAVBAR ===== -->
+
+    <!-- =======HERO SECTION ======== -->
+    <section
+      class="hero-section d-flex flex-column align-items-center justify-content-center position-relative"
+    >
+      <div class="container">
+        <div class="row">
+          <div class="section-title text-warn">
+            <h1 class="display-1">Building</h1>
+            <h1 class="display-1">a House?</h1>
+          </div>
+          <div class="subtitle">
+            <p class="w text-muted">
+              You'll get to personalize the details of your house when you're
+              building a house from the ground up—from the layout
+            </p>
+          </div>
+
+          <div class="d-flex flex-column flex-sm-row gap-2 gap-sm-0">
+            <input
+              type="email"
+              class="form-control px-3 py-2 rounded-0 rounded-sm-end-0"
+              placeholder="Enter a valid email address"
+            />
+
+            <button
+              class="btn btn-danger px-4 py-2 text-uppercase border-0 rounded-0 rounded-sm-start-0"
+              type="submit"
+            >
+              submit
+            </button>
+          </div>
+          <p class="note-text mt-5">
+            Image from
+            <a href="https://www.magnific.com/free-photos-vectors/business"
+              >Freepic</a
+            >
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- ======= END HERO SECTION ======== -->
+
+    <!-- ========== SERVICES SECTION ============ -->
+    <section
+      class="services-section d-flex flex-column align-items-center justify-content-center"
+    >
+      <div class="container p-0 mt-5">
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-0">
+          <div class="col">
+            <div class="card border-0 service-card h-100">
+              <div
+                class="card-body bg-card-1 text-white d-flex flex-column justify-content-between p-4"
+              >
+                <div>
+                  <h2 class="card-number display-3">01</h2>
+                  <h4 class="card-title mb-4">Schematic Design</h4>
+                  <p class="card-text fw-semibold">
+                    Sed ut perspiciatis unde omnis iste natus error sit
+                    voluptatem accusantium doloremque laudantium
+                  </p>
+                </div>
+                <a href="#" class="card-link-icon mt-3 align-self-start">
+                  <i class="bi bi-arrow-right-circle-fill"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card border-0 service-card h-100">
+              <div
+                class="card-body bg-card-2 text-white d-flex flex-column justify-content-between p-4"
+              >
+                <div>
+                  <h2 class="card-number display-3">02</h2>
+                  <h4 class="card-title mb-4">Documents</h4>
+                  <p class="card-text fw-semibold">
+                    Sed ut perspiciatis unde omnis iste natus error sit
+                    voluptatem accusantium doloremque laudantium
+                  </p>
+                </div>
+                <a href="#" class="card-link-icon mt-3 align-self-start">
+                  <i class="bi bi-arrow-right-circle-fill"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card border-0 service-card h-100">
+              <div
+                class="card-body bg-card-3 text-white d-flex flex-column justify-content-between p-4"
+              >
+                <div>
+                  <h2 class="card-number display-3">03</h2>
+                  <h4 class="card-title mb-4">Construction</h4>
+                  <p class="card-text fw-semibold">
+                    Sed ut perspiciatis unde omnis iste natus error sit
+                    voluptatem accusantium doloremque laudantium
+                  </p>
+                </div>
+                <a href="#" class="card-link-icon mt-3 align-self-start">
+                  <i class="bi bi-arrow-right-circle-fill"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card border-0 service-card h-100">
+              <div
+                class="card-body bg-card-4 text-white d-flex flex-column justify-content-between p-4"
+              >
+                <div>
+                  <h2 class="card-number display-3">04</h2>
+                  <h4 class="card-title mb-4">Build Construction</h4>
+                  <p class="card-text fw-semibold">
+                    Sed ut perspiciatis unde omnis iste natus error sit
+                    voluptatem accusantium doloremque laudantium
+                  </p>
+                </div>
+                <a href="#" class="card-link-icon mt-3 align-self-start">
+                  <i class="bi bi-arrow-right-circle-fill"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========== END SERVICES SECTION ============ -->
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about-section text-center">
+      <div class="container p-4">
+        <div class="row justify-content-center align-items-center">
+          <div class="col-10">
+            <h1 class="section-title mt-5 mb-4 text-warn display-4 fw-bold">
+              We are sustainable construction
+            </h1>
+            <p class="section-description mb-4 mx-auto">
+              We are the authority for completing construction projects in
+              environmentally sensitive surroundings. Our team is focused on
+              finding innovative solutions to the most complex construction
+              projects while ensuring that we limit our environmental footprint
+              and impact.
+            </p>
+            <a
+              href="#"
+              class="btn btn-danger mt-4 text-uppercase border-0 rounded-0 py-3 px-5"
+              >read more</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ============ END ABOUT ============ -->
+
+    <!-- ========== VISION SECTION ========= -->
+    <section class="services-vision-section py-5">
+      <div class="container px-0">
+        <div class="row g-0 min-vh-80">
+          <!-- Left Side -->
+          <div class="col-12 col-md-4 d-flex align-items-center bg-white">
+            <div class="p-5">
+              <p class="text-uppercase fw-semibold text-dark mb-2">
+                Our Vision
+              </p>
+              <h2 class="vision-title text-warn fw-bold mb-4">
+                Construction Services
+              </h2>
+              <p class="text-dark fw-bold mb-3">
+                We have gained experience in most major market segments,
+                including:
+              </p>
+              <ul class="vision-list mb-4">
+                <li>Data Centres</li>
+                <li>Commercial Interiors</li>
+                <li>Financial Centres</li>
+                <li>Retail</li>
+                <li>Hospitality</li>
+                <li>Sports</li>
+                <li>Manufacturing</li>
+              </ul>
+              <p class="note-text mt-3">
+                Image from
+                <a href="https://www.magnific.com/free-photos-vectors/business"
+                  >Freepic</a
+                >
+              </p>
+              <a
+                href="#"
+                class="btn btn-danger border-0 rounded-0 px-4 py-2 text-uppercase"
+                >Learn More</a
+              >
+            </div>
+          </div>
+
+          <!-- middle side -->
+          <div class="col-12 col-md-4">
+            <img src="./images/56.jpg" alt="Construction" class="img-cover" />
+          </div>
+
+          <!-- right side -->
+          <div class="col-12 col-md-4 d-flex flex-column">
+            <div class="flex-fill">
+              <img
+                src="./images/dddd.jpg"
+                alt="Construction 2"
+                class="img-cover"
+              />
+            </div>
+            <div class="flex-fill">
+              <img
+                src="./images/54e1d24a4951ab14f6da8c7dda79367d1d38d6ed5b586c48702779d59744cd59bb_1280.jpg"
+                alt="Construction 3"
+                class="img-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========== END VISION SECTION ========= -->
+
+    <!-- ============ CREATE SECTION =============== -->
+    <section class="create-section pt-5">
+      <div class="container px-5">
+        <div class="row">
+          <div class="col-12 col-md-6">
+            <p class="text-uppercase text-dark mb-2 fw-semibold">create your</p>
+            <h2 class="vision-title text-warn fw-bold mb-4">Dream Home</h2>
+            <p class="section-description mb-4 mx-auto">
+              We are founded on the belief that our collaborative nature and the
+              journey we take with our clients is reflected in every project by
+              creating exciting, functional, modern spaces.
+            </p>
+            <a
+              href="#"
+              class="btn btn-lg btn-danger border-0 mt-5 rounded-0 px-5 py-3 text-uppercase"
+              >Start Now</a
+            >
+          </div>
+
+          <div class="col-12 col-md-6">
+            <img src="./images/OBC8MR0.jpg" class="img-cover" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ============ END CREATE SECTION =============== -->
+
+    <!-- ========== FEATURES SECTION ========== -->
+    <section class="features-section position-relative pb-5">
+      <div class="feature-bg-image" style="height: 500px">
+        <img
+          src="./images/287633P6LV61303min.jpg"
+          class="w-100 h-100 object-fit-cover"
+          alt=""
+        />
+      </div>
+
+      <div class="container cards-overlay-container overlap-cards-wrapper">
+        <div class="row g-4 justify-content-center">
+          <div class="col-12 col-md-4">
+            <div class="feature-box-card border text-center bg-white p-5 h-100">
+              <div
+                class="icon-wrapper mx-auto mb-3 d-flex align-items-center justify-content-center"
+              >
+                <i class="icon bi bi-buildings"></i>
+              </div>
+              <h5 class="f-card-title mb-3">BUILDING</h5>
+              <p class="text-muted small">
+                Sample text. Click to select the text box. Click again or double
+                click to start editing the text.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="feature-box-card border text-center bg-white p-5 h-100">
+              <div
+                class="icon-wrapper mx-auto mb-3 d-flex align-items-center justify-content-center"
+              >
+                <i class="icon bi bi-pencil-square"></i>
+              </div>
+              <h5 class="f-card-title mb-3">PLANNING</h5>
+              <p class="text-muted small">
+                Sample text. Click to select the text box. Click again or double
+                click to start editing the text.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="feature-box-card border text-center bg-white p-5 h-100">
+              <div
+                class="icon-wrapper mx-auto mb-3 d-flex align-items-center justify-content-center"
+              >
+                <i class="icon bi bi-info-circle"></i>
+              </div>
+              <h5 class="f-card-title mb-3">ABOUT US</h5>
+              <p class="text-muted small">
+                Sample text. Click to select the text box. Click again or double
+                click to start editing the text.
+              </p>
+            </div>
+          </div>
+          <p class="note-text text-center mt-5">
+            Image from
+            <a href="https://www.magnific.com/free-photos-vectors/business"
+              >Freepic</a
+            >
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- ========== END FEATURES SECTION ========== -->
+
+    <!-- ========== ABOUT COMPANY SECTION ========== -->
+    <section class="about-company-section py-5">
+      <div class="container">
+        <div class="row align-items-center gy-4">
+          <div class="col-12 col-lg-7">
+            <div class="about-company-text">
+              <div class="about-line mb-3"></div>
+              <h2 class="about-company-title mb-4">About Our Company</h2>
+              <p class="about-company-desc mb-4">
+                Your dream: to make beautiful things that make life more
+                beautiful. To capture and reflect the world in a meaningful,
+                unique way. Our engineers facilitate project implementation from
+                design to construction, for flawless execution and results.
+              </p>
+              <a
+                href="#"
+                class="btn fw-bold btn-danger rounded-0 text-uppercase px-5 py-3"
+                >Start Now</a
+              >
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-5">
+            <img
+              src="./images/fisheyeshotnewresitentialbuildings_97070952.jpg"
+              alt=""
+              class="img-fluid about-company-img"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========== END ABOUT COMPANY SECTION ========== -->
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section class="contact-section py-5">
+      <div class="container container-contact p-5">
+        <div class="row justify-content-center mb-5">
+          <div class="col-12 col-lg-9 text-center">
+            <h2 class="contact-title">Get In Touch!</h2>
+            <div class="contact-line mx-auto my-3"></div>
+            <h5 class="contact-subtitle text-uppercase mb-3">
+              We are looking forward to start a project with you!
+            </h5>
+            <p class="contact-desc">
+              Morbi convallis metus eros, semper efficitur auctor. Etiam sit
+              amet convallis erat. Class aptent taciti sociosqu ad litora
+              torquent per conubia! Maecenas gravida lacus nec dolor suscipit
+              faucibus.
+            </p>
+          </div>
+        </div>
+
+        <div class="row gy-4">
+          <div class="col-12 col-lg-6">
+            <div class="contact-info d-flex flex-column gap-4">
+              <div class="contact-info-item d-flex align-items-start gap-3">
+                <div class="contact-icon">
+                  <i class="bi bi-geo-alt-fill"></i>
+                </div>
+                <p class="text-dark fw-bold mb-0">
+                  121 Rock Street, 21 Avenue,<br />New York, NY 92103-9000
+                </p>
+              </div>
+
+              <div class="contact-info-item d-flex align-items-start gap-3">
+                <div class="contact-icon">
+                  <i class="bi bi-telephone-fill"></i>
+                </div>
+                <p class="text-dark fw-bold mb-0">
+                  1 (234) 567-891 <br />1 (234) 987-654
+                </p>
+              </div>
+
+              <div class="contact-info-item d-flex align-items-start gap-3">
+                <div class="contact-icon">
+                  <i class="bi bi-clock-fill"></i>
+                </div>
+                <p class="text-dark fw-bold mb-0">
+                  Mon – Fri …… 10 am – 8 pm<br />Sat, Sun …… Closed
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-6">
+            <form action="#" class="contact-form">
+              <div class="mb-3">
+                <input
+                  type="text"
+                  name="name"
+                  placeholder="Enter your Name"
+                  class="form-input-custom w-100"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <input
+                  type="email"
+                  name="email"
+                  placeholder="Enter a valid email address"
+                  class="form-input-custom w-100"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <textarea
+                  name="message"
+                  placeholder="Enter your message"
+                  rows="5"
+                  class="form-input-custom w-100"
+                  required
+                ></textarea>
+              </div>
+              <button
+                type="submit"
+                class="btn btn-danger rounded-0 py-2 px-4 text-uppercase"
+              >
+                Submit
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========== END CONTACT SECTION ========== -->
+
+<!-- ========== FOOTER ========== -->
+ <footer id="main-footer" class="py-4 bg-dark text-center border-top border-secondary border-opacity-10">
+      <div class="container">
+        <p class="text-white small mb-0">
+          Sample text. Click to select the text box. Click again or double click
+          to start editing the text.
+        </p>
+      </div>
+    </footer>
+    <div class="bg-dark py-3 text-center text-white">
+      <div class="container">
+        <p class="small mb-0">
+          © 2026 All Rights Reserved
+          <a href="#" class=" text-decoration-none text-warn fw-bold">
+            Razan Ataya
+          </a>
+          • Supervised by
+          <a href="#" class=" text-decoration-none text-warn fw-bold">
+            Alaa Aldin Alhallak
+          </a>
+        </p>
+      </div>
+    </div> 
+
+
+
+<!-- ========== END FOOTER ========== -->
+
+
+
+
+
+
+
+    
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
